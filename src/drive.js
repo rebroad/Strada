@@ -105,7 +105,7 @@ export class Drive {
       if(!occupied||d<=0)break
       d=max(0,d-2.65)
     }
-    const speed=this.wrecked?0:clamp(this.vel,0,9)
+    const speed=this.vel
     this.d=d
     this.l=l
     if(this.weather!=null)climate(this,this.weather,d)
